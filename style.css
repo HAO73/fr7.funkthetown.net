@@ -1,0 +1,47 @@
+body{background:url('floimageoff.png') center/cover fixed;min-height:100vh;position:relative;text-align:center;padding:2.4rem;overflow:hidden;}
+/* Overlay léger pour améliorer la lisibilité sans masquer l'image de fond */
+body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.4);z-index:-1;}
+h1{color:white;font-size:3rem;margin:1.8rem 0;text-shadow:2px 2px 6px rgba(0,0,0,0.8);font-weight:bold;}
+a{display:inline-block;margin:1.728rem;padding:2.16rem 4.32rem;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);color:white;text-decoration:none;border-radius:25px;font-weight:bold;transition:all 0.3s ease;border:2px solid rgba(255,255,255,0.3);box-shadow:0 4px 15px rgba(0,0,0,0.3);}
+a:hover{transform:translateY(-2px);background:rgba(255,255,255,0.3);border-color:rgba(255,255,255,0.6);box-shadow:0 8px 25px rgba(0,0,0,0.4);}
+a span{color:white;}
+img{margin:1.2rem;border-radius:15px;transition:transform 0.3s ease;}
+/* Logo F7 adapté au fond */
+img[src="F7-LOGO.jpg"]{max-width:300px;height:auto;box-shadow:0 15px 35px rgba(0,0,0,0.6);border:3px solid rgba(255,255,255,0.4);margin:2.4rem auto;display:block;backdrop-filter:blur(5px);background:rgba(255,255,255,0.1);}
+img[src="F7-LOGO.jpg"]:hover{transform:scale(1.05);box-shadow:0 20px 40px rgba(0,0,0,0.7);}
+.background{max-width:180px;height:auto;opacity:0.9;box-shadow:0 10px 25px rgba(0,0,0,0.4);border:2px solid rgba(255,255,255,0.3);}
+.background:hover{transform:scale(1.02);opacity:1;}
+/* Règle supprimée - causait un conflit avec la page QuiNousSOmmes.html */
+.home-button{position:fixed;bottom:2rem;right:2rem;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);color:white;text-decoration:none;border-radius:50px;padding:1rem 2rem;font-weight:bold;border:2px solid rgba(255,255,255,0.3);transition:all 0.3s ease;z-index:1000;}
+.home-button:hover{background:rgba(255,255,255,0.3);transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,0.3);}
+p {
+font-size: 7.2rem;
+color:white
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    body{padding:1.8rem;}
+    h1{font-size:2.64rem;margin:1.44rem 0;}
+    a{margin:1.296rem;padding:1.728rem 3.24rem;font-size:1.944rem;}
+    img[src="F7-LOGO.jpg"]{max-width:240px;}
+    p{font-size:5.4rem;}
+}
+
+@media (max-width: 768px) {
+    body{padding:1.3rem;}
+    h1{font-size:2.34rem;margin:1.3rem 0;}
+    a{margin:1.17rem;padding:1.638rem 2.808rem;font-size:1.872rem;display:block;max-width:585px;margin:1.17rem auto;}
+    img[src="F7-LOGO.jpg"]{max-width:234px;}
+    p{font-size:3.9rem;}
+    .home-button{bottom:1.3rem;right:1.3rem;padding:1.04rem 1.95rem;font-size:1.17rem;}
+}
+
+@media (max-width: 480px) {
+    body{padding:0.65rem;}
+    h1{font-size:1.95rem;margin:1.04rem 0;}
+    a{padding:1.404rem 2.34rem;font-size:1.755rem;max-width:468px;}
+    img[src="F7-LOGO.jpg"]{max-width:195px;}
+    p{font-size:2.6rem;}
+    .home-button{bottom:0.65rem;right:0.65rem;padding:0.91rem 1.56rem;font-size:1.04rem;}
+}

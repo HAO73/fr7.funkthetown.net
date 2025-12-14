@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{margin:0;padding:0;overflow:auto;}  /* Permettre le scroll sur toutes les tailles */
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:960px;margin:0.6rem auto;padding:0.6rem;}
+.service-card{text-align:center;transition:all 0.3s ease;min-height:456px;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+.service-card:hover{transform:translateY(-12px);}
+.service-card div{color:white;font-size:1.56rem;font-weight:bold;margin-top:1.8rem;}
+.service-card:last-child div{font-size:1.32rem;}
+.service-card img{max-width:264px;max-height:264px;object-fit:cover;border-radius:50%;transition:transform 0.3s ease;width:264px;height:264px;}
+.service-card:nth-child(2) img, .service-card:nth-child(3) img, .service-card:nth-child(4) img{object-fit:contain;}
+.service-card:last-child img{width:303.6px;height:303.6px;max-width:303.6px;max-height:303.6px;}
+.service-card:hover img{transform:scale(1.1);}
+.header-image{text-align:center;margin:1.2rem 0;}
+.header-image img{max-width:480px;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.4);}
+@media (max-width:768px){
+    .services-grid{grid-template-columns:1fr;gap:1.2rem;padding:0.6rem;}
+    .service-card{min-height:384px;}
+    .service-card img{width:216px;height:216px;max-width:216px;max-height:216px;}
+    .service-card:last-child img{width:248.4px;height:248.4px;max-width:248.4px;max-height:248.4px;}
+    .service-card div{font-size:1.32rem;}
+    .service-card:last-child div{font-size:1.14rem;}
+    /* Mobile : Bouton sous le contenu */
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:2rem auto 1rem auto;display:block;text-align:center;width:fit-content;padding:1.2rem 2.4rem;font-size:1.08rem;}
+}
+
+@media (max-width: 480px) {
+    .services-grid{grid-template-columns:1fr;gap:0.6rem;padding:0.3rem;max-width:100%;margin:0.3rem auto;}
+    .service-card{min-height:300px;padding:0.6rem;}
+    .service-card img{width:168px;height:168px;max-width:168px;max-height:168px;}
+    .service-card:last-child img{width:193.2px;height:193.2px;max-width:193.2px;max-height:193.2px;}
+    .service-card div{font-size:1.08rem;margin-top:1.2rem;}
+    .service-card:last-child div{font-size:0.96rem;}
+    body{padding:0.6rem;}
+    /* Mobile : Bouton sous le contenu */
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:1.5rem auto 0.5rem auto;display:block;text-align:center;width:fit-content;padding:0.84rem 1.44rem;font-size:0.96rem;}
+}
+
+@media (max-width: 360px) {
+    .service-card img{width:144px;height:144px;max-width:144px;max-height:144px;}
+    .service-card:last-child img{width:165.6px;height:165.6px;max-width:165.6px;max-height:165.6px;}
+    .service-card div{font-size:0.96rem;}
+    .service-card:last-child div{font-size:0.84rem;}
+}
+.home-button{position:fixed;bottom:4.8rem;right:2.4rem;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);color:white;text-decoration:none;border-radius:50px;padding:1.2rem 2.4rem;font-weight:bold;border:2px solid rgba(255,255,255,0.3);transition:all 0.3s ease;z-index:9999;}
+.home-button:hover{background:rgba(255,255,255,0.3);transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,0.3);}
+</style>
+</head>
+<body>
+
+<a href="index.html" class="home-button">← Home</a>
+
+<div class="header-image">
+
+</div>
+
+<div class="services-grid">
+<div class="service-card">
+<a href="https://events.funkthetown.net"><img src="F2TEVENTS.jpg" alt=""></a>
+<div>Organisateur d'evenements</div>
+</div>
+
+<div class="service-card">
+<a href="https://funkthetownclothes.myspreadshop.fr/"><img src="FKT-CLOTHES8LOGO-3.png" alt=""></a>
+<div>Collection de Vetements</div>
+</div>
+
+<div class="service-card">
+<a href="https://funkthetown-recordings.bandcamp.com"><img src="LOGO_FTTR.jpg" alt=""></a>
+<div>Label de Musique</div>
+</div>
+
+<div class="service-card">
+<a href="https://radio.funkthetown.net"><img src="ftradio.png" alt=""></a>
+<div>Radio Planétaire </div>
+</div>
+</div>
+
+</body>
+</html>

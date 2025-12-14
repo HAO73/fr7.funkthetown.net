@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{background:url('floimageoff.png') center/cover fixed !important;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem;position:relative;overflow:auto;}  /* Permettre le scroll */
+body::before{content:'';position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.4);z-index:-1;}
+h1{color:#f0f0f0;font-size:3rem;margin:2rem 0;font-weight:bold;max-width:900px;line-height:1.3;text-align:center;text-shadow:0 0 10px rgba(255,255,255,0.4), 2px 2px 4px rgba(0,0,0,0.6);}
+.activité{min-height:100px;width:100%;max-width:600px;margin-top:2rem;}
+@media (max-width:768px){
+    h1{font-size:2.2rem;margin:1.5rem 0;max-width:95%;}
+    body{padding:1rem;justify-content:flex-start;padding-top:2rem;}
+    /* Mobile : Bouton sous le contenu */
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:2rem auto 1rem auto;display:block;text-align:center;width:fit-content;padding:1rem 2rem;font-size:0.9rem;}
+}
+
+@media (max-width: 480px) {
+    h1{font-size:1.8rem;margin:1rem 0;max-width:100%;line-height:1.2;}
+    body{padding:0.5rem;padding-top:1rem;}
+    .activité{margin-top:1rem;}
+    /* Mobile : Bouton sous le contenu */
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:1.5rem auto 0.5rem auto;display:block;text-align:center;width:fit-content;padding:0.7rem 1.2rem;font-size:0.8rem;}
+}
+
+@media (max-width: 360px) {
+    h1{font-size:1.5rem;line-height:1.1;}
+}
+.home-button{position:fixed;bottom:4rem;right:2rem;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);color:white;text-decoration:none;border-radius:50px;padding:1rem 2rem;font-weight:bold;border:2px solid rgba(255,255,255,0.3);transition:all 0.3s ease;z-index:9999;}
+.home-button:hover{background:rgba(255,255,255,0.3);transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,0.3);}
+</style>
+</head>
+<body>
+
+<a href="index.html" class="home-button">← Home</a>
+
+<h1>Nous le faisons avec delicatesse, joie et bon entrain.</h1>
+
+<div class="activité">
+
+
+</div>
+
+
+
+
+</body>
+</html>

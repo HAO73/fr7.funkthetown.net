@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Document</title>
+<style>
+body{margin:0;padding:0;height:100vh;overflow:hidden;position:relative;}
+
+/* Desktop : Photos côte à côte */
+.Def_Asso{display:flex;flex-direction:row;width:100%;height:100vh;position:absolute;top:0;left:0;z-index:-2;align-items:center;justify-content:center;gap:4rem;}
+.person-column{width:45%;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:2rem;}
+.person-column:first-child{padding-right:2rem;}
+.person-column:last-child{padding-left:2rem;}
+.person-column img{max-width:80%;max-height:70vh;object-fit:contain;margin:0;border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.5);}
+.person-text{margin-top:2rem;width:100%;text-align:center;color:white;font-size:2.4rem;font-weight:bold;text-shadow:2px 2px 6px rgba(0,0,0,0.8);background:rgba(0,0,0,0.5);padding:1.5rem;border-radius:10px;backdrop-filter:blur(5px);}
+.foreground-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background-image:url('floimageoff.png');background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0.05;z-index:-1;pointer-events:none;}
+.content{position:fixed;top:0;left:0;width:100%;height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;z-index:1;pointer-events:none;}
+.content h1{color:white;font-size:6.48rem;text-shadow:3px 3px 8px rgba(0,0,0,0.9);font-weight:bold;margin:0;background:rgba(0,0,0,0.3);padding:2.16rem 4.32rem;border-radius:15px;backdrop-filter:blur(5px);}
+.scroll-indicator{position:fixed;bottom:4.32rem;left:50%;transform:translateX(-50%);color:white;font-size:2.592rem;text-shadow:2px 2px 4px rgba(0,0,0,0.8);z-index:2;animation:bounce 2s infinite;}
+@keyframes bounce{0%,20%,50%,80%,100%{transform:translateX(-50%) translateY(0);}40%{transform:translateX(-50%) translateY(-10px);}60%{transform:translateX(-50%) translateY(-5px);}}
+
+/* Tablettes : transition progressive */
+@media (max-width:1024px) and (min-width:769px){
+    .Def_Asso{gap:3rem;}
+    .person-column{width:48%;}
+    .person-column img{max-width:85%;max-height:65vh;}
+    .person-text{font-size:2.2rem;padding:1.2rem;}
+}
+
+@media (max-width:768px){
+    /* Mobile : Autoriser le scroll et placer le bouton sous le contenu */
+    body{overflow-y:auto !important;height:auto !important;min-height:100vh;}
+    .Def_Asso{flex-direction:column !important;gap:0;position:relative !important;height:auto !important;min-height:calc(100vh - 120px);}
+    .person-column{width:100%;height:auto;padding:1.5rem;min-height:40vh;}
+    .person-column:first-child{padding-bottom:1rem;padding-right:1.5rem;}
+    .person-column:last-child{padding-top:1rem;padding-left:1.5rem;}
+    .person-column img{max-width:60%;max-height:45%;}
+    .person-text{font-size:2rem;margin-top:1.5rem;}
+    .content h1{font-size:4.32rem;padding:1.728rem 3.24rem;}
+    .scroll-indicator{font-size:2.16rem;}
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:2rem auto 1rem auto;display:block;text-align:center;width:fit-content;padding:1.728rem 3.24rem;font-size:1.944rem;}
+}
+
+@media (max-width: 480px) {
+    /* Très petits écrans : optimisation mobile */
+    body{overflow-y:auto !important;height:auto !important;min-height:100vh;}
+    .Def_Asso{flex-direction:column !important;gap:0;position:relative !important;height:auto !important;min-height:calc(100vh - 100px);}
+    .person-column{width:100%;height:auto;padding:1rem;min-height:35vh;}
+    .person-column:first-child{padding-bottom:0.5rem;padding-right:1rem;}
+    .person-column:last-child{padding-top:0.5rem;padding-left:1rem;}
+    .person-column img{max-width:80%;max-height:35%;}
+    .person-text{font-size:1.8rem;margin-top:1rem;padding:1rem;}
+    .home-button{position:relative !important;bottom:auto !important;right:auto !important;margin:1.5rem auto 0.5rem auto;display:block;text-align:center;width:fit-content;padding:1.512rem 2.592rem;font-size:1.728rem;}
+}
+.home-button{position:fixed;bottom:8.64rem;right:4.32rem;background:rgba(255,255,255,0.2);backdrop-filter:blur(10px);color:white;text-decoration:none;border-radius:50px;padding:2.16rem 4.32rem;font-weight:bold;border:2px solid rgba(255,255,255,0.3);transition:all 0.3s ease;z-index:9999;}
+.home-button:hover{background:rgba(255,255,255,0.3);transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,0,0,0.3);}
+</style>
+</head>
+<body>
+
+<a href="index.html" class="home-button">← Home</a>
+
+<div class="Def_Asso">
+<div class="person-column">
+<img src="pat.jpg" alt="Pat">
+<div class="person-text">
+Art Director
+</div>
+</div>
+<div class="person-column">
+<img src="flo.jpg" alt="Flo">
+<div class="person-text">
+Creative Director
+</div>
+</div>
+</div>
+
+<div class="foreground-overlay"></div>
+
+<div class="content">
+
+</div>
+
+<div class="scroll-indicator">
+
+</div>
+
+</body>
+</html>
